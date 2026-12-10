@@ -28,7 +28,7 @@ Users should be able to:
 
 ### Screenshot
 
-![Base Apparel coming soon page preview](./preview.jpg)
+![Base Apparel coming soon page preview](./images/preview.jpg)
 
 ### Links
 
